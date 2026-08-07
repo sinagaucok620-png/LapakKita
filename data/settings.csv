@@ -1,0 +1,33 @@
+﻿setting_key,value,description
+store_name,Po Hai Delivery,Nama toko
+logo_url,,URL logo publik. Kosong = gunakan placeholder lokal
+store_mode,AUTO,AUTO / OPEN / CLOSED
+open_time,09:00,Jam buka (24 jam)
+close_time,23:00,Jam tutup (24 jam)
+timezone,Asia/Phnom_Penh,Zona waktu untuk mode AUTO
+currency_code,THB,Kode mata uang
+currency_symbol,฿,Simbol mata uang
+max_active_products,20,Maksimal produk aktif yang ditampilkan
+default_eta_min,15,ETA minimum default
+default_eta_max,25,ETA maksimum default
+minimum_order,0,"Minimum order, 0 = tidak ada"
+default_delivery_fee,0,Biaya delivery default
+announcement_active,TRUE,TRUE / FALSE
+announcement_id,Pengantaran hanya sampai lobby gedung.,Pengumuman Indonesia
+announcement_en,Delivery is available to the building lobby only.,Pengumuman English
+announcement_km,ដឹកជញ្ជូនត្រឹមតែឡប់ប៊ីអគារ។,Pengumuman Khmer
+announcement_th,จัดส่งถึงล็อบบี้อาคารเท่านั้น,Pengumuman Thai
+announcement_vi,Chỉ giao hàng đến sảnh tòa nhà.,Pengumuman Vietnamese
+announcement_zh,仅配送至大楼大堂。,Pengumuman Chinese
+closed_message_id,Toko sedang tutup. Kamu tetap bisa melihat produk dan menyiapkan keranjang.,Pesan CLOSED Indonesia
+closed_message_en,The store is closed. You can still browse and prepare your cart.,Pesan CLOSED English
+closed_message_km,ហាងបិទហើយ។ អ្នកនៅតែអាចមើលទំនិញ និងរៀបចំកន្ត្រកបាន។,Pesan CLOSED Khmer
+closed_message_th,ร้านปิดอยู่ คุณยังสามารถดูสินค้าและเตรียมตะกร้าได้,Pesan CLOSED Thai
+closed_message_vi,Cửa hàng đang đóng. Bạn vẫn có thể xem sản phẩm và chuẩn bị giỏ hàng.,Pesan CLOSED Vietnamese
+closed_message_zh,商店已关闭。您仍可浏览商品并准备购物车。,Pesan CLOSED Chinese
+staff_message_language,id,id / en / km / th / vi / zh
+telegram_username,Samplerasdip,Tanpa @
+whatsapp_number,,Gunakan format internasional tanpa +
+order_channel,TELEGRAM,TELEGRAM / WHATSAPP / BOTH
+visitor_notify,FALSE,Aktif jika VISITOR_ENDPOINT di config.js sudah diisi
+data_version,1,Naikkan angka bila ingin memaksa refresh data

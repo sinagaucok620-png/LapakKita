@@ -1,0 +1,5 @@
+﻿building_id,building_name,lobby_note,service_fee,eta_min,eta_max,active,sort
+B01,Grand Diamond City,Main lobby,0,15,25,True,1
+B02,Crown,Main lobby / reception,0,15,25,True,2
+B03,Star Vegas,Main lobby,10,20,30,True,3
+B04,Holiday Palace,Main lobby,10,20,30,True,4

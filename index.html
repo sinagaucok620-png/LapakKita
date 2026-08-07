@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#243B78" />
+  <meta name="description" content="Po Hai Delivery — fast lobby delivery." />
+  <title>Po Hai Delivery</title>
+  <link rel="icon" href="assets/brand/logo-placeholder.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/app.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#" aria-label="Po Hai Delivery">
+        <img id="brandLogo" src="assets/brand/logo-placeholder.svg" alt="Po Hai Delivery" />
+        <div class="brand-copy">
+          <strong id="storeName">Po Hai Delivery</strong>
+          <div class="store-meta">
+            <span id="statusBadge" class="status-badge">OPEN</span>
+            <span id="hoursText">09:00–23:00</span>
+          </div>
+          <small><span data-i18n="delivery_to_lobby">Delivery to Lobby</span> · <span id="headerEta">15–25 min</span></small>
+        </div>
+      </a>
+
+      <label class="search-box" aria-label="Search">
+        <span>⌕</span>
+        <input id="searchInput" type="search" autocomplete="off" placeholder="Search products..." />
+      </label>
+
+      <div class="header-actions">
+        <button id="languageBtn" class="icon-button" type="button" aria-label="Language">🌐 <span id="langCode">EN</span></button>
+        <button id="cartHeaderBtn" class="icon-button cart-icon" type="button" aria-label="Cart">🛒<span id="headerCartBadge" class="count-badge">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <div id="announcementBar" class="announcement hidden"></div>
+  <div id="closedNotice" class="closed-notice hidden" role="status">
+    <div class="closed-dot">●</div>
+    <div><strong id="closedTitle">Store Closed</strong><p id="closedMessage"></p><small><span data-i18n="opens_at">Opens again at</span> <b id="nextOpen">09:00</b></small></div>
+  </div>
+
+  <main class="page-shell" id="catalogArea">
+    <section class="catalog-panel">
+      <nav id="categoryTabs" class="category-tabs" aria-label="Categories"></nav>
+      <div class="section-heading">
+        <div><span id="sectionAccent" class="section-accent">✦</span><h1 id="sectionTitle">Today’s Picks</h1></div>
+        <button id="seeAllBtn" class="text-button" type="button"><span data-i18n="see_all">See all</span> →</button>
+      </div>
+      <div id="productGrid" class="product-grid"></div>
+      <div id="emptyState" class="empty-state hidden">No products found.</div>
+    </section>
+
+    <aside id="desktopCart" class="cart-panel desktop-cart">
+      <div class="cart-panel-head">
+        <div class="cart-bag">🛍️<span id="desktopCartBadge" class="count-badge">0</span></div>
+        <div><strong><span id="desktopCartCount">0 items</span> · <span id="desktopCartTotal">฿0</span></strong><small><span data-i18n="delivery_to_lobby">Delivery to Lobby</span> · <span id="desktopEta">15–25 min</span></small></div>
+      </div>
+      <div id="desktopCartItems" class="cart-items"></div>
+      <div class="cart-totals">
+        <div><span data-i18n="subtotal">Subtotal</span><b id="desktopSubtotal">฿0</b></div>
+        <div><span data-i18n="delivery_fee">Delivery Fee</span><b id="desktopFee">฿0</b></div>
+        <div class="grand-total"><span data-i18n="total">Total</span><b id="desktopGrandTotal">฿0</b></div>
+      </div>
+      <div class="checkout-fields">
+        <label><span data-i18n="building">Building</span><select id="desktopBuilding"></select><small id="desktopLobbyNote"></small></label>
+        <div class="field-row">
+          <fieldset><legend data-i18n="payment">Payment</legend><div class="payment-options"><button type="button" class="payment-btn active" data-payment="Cash">💵 <span data-i18n="cash">Cash</span></button><button type="button" class="payment-btn" data-payment="QR">▦ <span data-i18n="qr_pay">QR Pay</span></button></div></fieldset>
+          <label><span data-i18n="note_optional">Note (Optional)</span><input id="desktopNote" type="text" maxlength="120" placeholder="Add a note..." /></label>
+        </div>
+      </div>
+      <button id="desktopPlaceOrder" class="primary-cta" type="button"><span data-i18n="place_order">Place Order</span> · <span id="desktopCtaTotal">฿0</span><small><span data-i18n="delivery_to_lobby">Delivery to Lobby</span> · <span id="desktopCtaEta">15–25 min</span></small></button>
+      <p id="desktopCheckoutHint" class="checkout-hint"></p>
+    </aside>
+  </main>
+
+  <div id="mobileCartBar" class="mobile-cart-bar hidden">
+    <button id="mobileCartOpen" class="mobile-cart-summary" type="button"><span class="mobile-cart-icon">🛍️<b id="mobileCartBadge">0</b></span><span><strong id="mobileCartLine">0 items · ฿0</strong><small><span data-i18n="delivery_to_lobby">Delivery to Lobby</span> · <span id="mobileEta">15–25 min</span></small></span><em data-i18n="view_cart">View Cart</em></button>
+  </div>
+
+  <div id="sheetBackdrop" class="sheet-backdrop hidden"></div>
+  <section id="mobileCartSheet" class="mobile-sheet" aria-label="Cart">
+    <div class="sheet-handle"></div>
+    <div class="mobile-sheet-head"><strong data-i18n="your_cart">Your Cart</strong><button id="mobileCartClose" type="button">✕</button></div>
+    <div id="mobileCartItems" class="cart-items"></div>
+    <div class="cart-totals">
+      <div><span data-i18n="subtotal">Subtotal</span><b id="mobileSubtotal">฿0</b></div>
+      <div><span data-i18n="delivery_fee">Delivery Fee</span><b id="mobileFee">฿0</b></div>
+      <div class="grand-total"><span data-i18n="total">Total</span><b id="mobileGrandTotal">฿0</b></div>
+    </div>
+    <div class="checkout-fields">
+      <label><span data-i18n="building">Building</span><select id="mobileBuilding"></select><small id="mobileLobbyNote"></small></label>
+      <fieldset><legend data-i18n="payment">Payment</legend><div class="payment-options"><button type="button" class="payment-btn active" data-payment="Cash">💵 <span data-i18n="cash">Cash</span></button><button type="button" class="payment-btn" data-payment="QR">▦ <span data-i18n="qr_pay">QR Pay</span></button></div></fieldset>
+      <label><span data-i18n="note_optional">Note (Optional)</span><input id="mobileNote" type="text" maxlength="120" placeholder="Add a note..." /></label>
+    </div>
+    <button id="mobilePlaceOrder" class="primary-cta" type="button"><span data-i18n="place_order">Place Order</span> · <span id="mobileCtaTotal">฿0</span><small><span data-i18n="delivery_to_lobby">Delivery to Lobby</span> · <span id="mobileCtaEta">15–25 min</span></small></button>
+    <p id="mobileCheckoutHint" class="checkout-hint"></p>
+  </section>
+
+  <div id="languageModal" class="modal-backdrop hidden">
+    <div class="modal-card"><div class="modal-head"><div><strong data-i18n="select_language">Select language</strong><small>Po Hai Delivery</small></div><button class="modal-close" data-close-modal="languageModal">✕</button></div><div id="languageGrid" class="language-grid"></div></div>
+  </div>
+
+  <div id="channelModal" class="modal-backdrop hidden">
+    <div class="modal-card compact"><div class="modal-head"><div><strong data-i18n="order_via">Send order via</strong><small id="orderIdPreview"></small></div><button class="modal-close" data-close-modal="channelModal">✕</button></div><div id="channelButtons" class="channel-buttons"></div></div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

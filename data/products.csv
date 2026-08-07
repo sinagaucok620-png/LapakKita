@@ -1,0 +1,21 @@
+﻿product_id,category_id,name_id,name_en,name_km,name_th,name_vi,name_zh,unit_label,price,image_url,status,best_seller,featured,sort,note
+P01,drinks,Jus Alpukat,Avocado Smoothie,ប័រក្រឡុក,อะโวคาโดปั่น,Sinh tố bơ,牛油果冰沙,16 oz,65,assets/products/p01.svg,AVAILABLE,True,TRUE,1,Creamy & fresh
+P02,drinks,Teh Susu,Milk Tea,តែទឹកដោះគោ,ชานม,Trà sữa,奶茶,16 oz,55,assets/products/p02.svg,AVAILABLE,True,TRUE,2,Smooth milk tea
+P03,drinks,Cola,Cola,កូឡា,โคล่า,Cola,可乐,320 ml,20,assets/products/p03.svg,AVAILABLE,True,TRUE,3,Chilled can
+P04,snacks,Mi Instan,Instant Noodles,មីកញ្ចប់,บะหมี่กึ่งสำเร็จรูป,Mì ăn liền,方便面,1 cup,35,assets/products/p04.svg,AVAILABLE,True,TRUE,4,Tom yum style
+P05,snacks,Keripik Kentang,Potato Chips,ដំឡូងបារាំងបំពង,มันฝรั่งทอด,Khoai tây chiên,薯片,42 g,25,assets/products/p05.svg,AVAILABLE,True,TRUE,5,Classic salted
+P06,snacks,Roti Susu,Milk Bread,នំប៉័ងទឹកដោះគោ,ขนมปังนม,Bánh mì sữa,牛奶面包,1 loaf,30,assets/products/p06.svg,AVAILABLE,False,TRUE,6,Soft bread
+P07,drinks,Air Mineral,Mineral Water,ទឹកសុទ្ធ,น้ำดื่ม,Nước khoáng,矿泉水,600 ml,15,assets/products/p07.svg,AVAILABLE,True,TRUE,7,Cold bottle
+P08,snacks,Stik Cokelat,Chocolate Sticks,នំប៉័ងដំបងសូកូឡា,ช็อกโกแลตสติ๊ก,Que sô-cô-la,巧克力棒,1 box,30,assets/products/p08.svg,AVAILABLE,False,TRUE,8,Chocolate snack
+P09,drinks,Teh Hijau,Green Tea,តែបៃតង,ชาเขียว,Trà xanh,绿茶,500 ml,20,assets/products/p09.svg,AVAILABLE,False,FALSE,9,Ready to drink
+P10,drinks,Susu Kopi,Coffee Milk,កាហ្វេទឹកដោះគោ,กาแฟนม,Cà phê sữa,咖啡牛奶,16 oz,45,assets/products/p10.svg,AVAILABLE,True,FALSE,10,Fresh coffee milk
+P11,drinks,Smoothie Mangga,Mango Smoothie,ស្វាយក្រឡុក,มะม่วงปั่น,Sinh tố xoài,芒果冰沙,16 oz,50,assets/products/p11.svg,AVAILABLE,False,FALSE,11,Fresh mango
+P12,drinks,Jus Jeruk,Fresh Orange Juice,ទឹកក្រូចស្រស់,น้ำส้มคั้นสด,Nước cam ép,鲜榨橙汁,16 oz,45,assets/products/p12.svg,AVAILABLE,True,FALSE,12,Freshly squeezed
+P13,snacks,Biskuit,Crackers,នំក្រេកឃឺ,แครกเกอร์,Bánh quy giòn,苏打饼干,1 pack,20,assets/products/p13.svg,AVAILABLE,False,FALSE,13,Crispy crackers
+P14,snacks,Kue Kering,Cookies,ខូគី,คุกกี้,Bánh quy,曲奇,1 pack,25,assets/products/p14.svg,AVAILABLE,False,FALSE,14,Sweet snack
+P15,snacks,Kacang Panggang,Roasted Peanuts,សណ្តែកដីអាំង,ถั่วลิสงคั่ว,Đậu phộng rang,烤花生,1 pack,20,assets/products/p15.svg,AVAILABLE,False,FALSE,15,Lightly salted
+P16,daily,Tisu,Tissue Pack,ក្រដាសជូតមាត់,ทิชชู่,Khăn giấy,纸巾,1 pack,25,assets/products/p16.svg,AVAILABLE,True,FALSE,16,Pocket tissue
+P17,daily,Tisu Basah,Wet Wipes,ក្រដាសសើម,ทิชชู่เปียก,Khăn ướt,湿巾,1 pack,20,assets/products/p17.svg,AVAILABLE,False,FALSE,17,Refreshing wipes
+P18,daily,Pasta Gigi,Toothpaste,ថ្នាំដុសធ្មេញ,ยาสีฟัน,Kem đánh răng,牙膏,1 tube,45,assets/products/p18.svg,AVAILABLE,False,FALSE,18,Daily essential
+P19,daily,Sikat Gigi,Toothbrush,ច្រាសដុសធ្មេញ,แปรงสีฟัน,Bàn chải đánh răng,牙刷,1 pc,25,assets/products/p19.svg,AVAILABLE,False,FALSE,19,Soft bristle
+P20,daily,Sabun Batang,Soap Bar,សាប៊ូដុំ,สบู่ก้อน,Xà phòng bánh,香皂,1 pc,30,assets/products/p20.svg,AVAILABLE,False,FALSE,20,Fresh clean

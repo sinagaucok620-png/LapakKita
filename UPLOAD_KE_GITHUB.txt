@@ -1,0 +1,26 @@
+PO HAI DELIVERY — GITHUB READY
+
+1. Buka repository GitHub kamu.
+2. Upload SEMUA isi folder ini ke ROOT repository.
+   index.html harus sejajar dengan folder css, js, data, assets.
+3. GitHub > Settings > Pages.
+4. Source: Deploy from a branch.
+5. Branch: main | Folder: /(root) > Save.
+6. Tunggu deployment selesai lalu buka link GitHub Pages.
+
+Website LANGSUNG berjalan memakai data lokal di folder /data.
+Tidak perlu Google Sheets / Apps Script untuk tahap ini.
+
+Kontak order sekarang mengikuti data/settings.csv.
+Jika ingin mengganti Telegram, edit baris:
+telegram_username,Samplerasdip,...
+
+Jika ingin paksa toko buka saat testing:
+store_mode,OPEN,...
+
+Mode final operasional:
+store_mode,AUTO,...
+open_time,09:00,...
+close_time,23:00,...
+
+JANGAN upload token bot/password/API secret ke repository publik.

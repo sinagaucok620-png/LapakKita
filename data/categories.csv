@@ -1,0 +1,4 @@
+﻿category_id,name_id,name_en,name_km,name_th,name_vi,name_zh,icon,sort,active
+drinks,Minuman,Drinks,ភេសជ្ជៈ,เครื่องดื่ม,Đồ uống,饮料,🥤,1,True
+snacks,Snack,Snacks,អាហារសម្រន់,ของว่าง,Đồ ăn nhẹ,零食,🍿,2,True
+daily,Kebutuhan,Daily Needs,របស់ប្រើប្រចាំថ្ងៃ,ของใช้ประจำวัน,Đồ dùng hằng ngày,日用品,🛍️,3,True

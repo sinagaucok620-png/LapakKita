@@ -1,0 +1,33 @@
+﻿key,id,en,km,th,vi,zh
+search_placeholder,Cari produk...,Search products...,ស្វែងរកទំនិញ...,ค้นหาสินค้า...,Tìm sản phẩm...,搜索商品...
+best_seller,Best Seller,Best Seller,លក់ដាច់បំផុត,ขายดี,Bán chạy,畅销
+today_picks,Pilihan Hari Ini,Today’s Picks,ជម្រើសថ្ងៃនេះ,ตัวเลือกวันนี้,Gợi ý hôm nay,今日精选
+see_all,Lihat semua,See all,មើលទាំងអស់,ดูทั้งหมด,Xem tất cả,查看全部
+open,BUKA,OPEN,បើក,เปิด,MỞ,营业
+closed,TUTUP,CLOSED,បិទ,ปิด,ĐÓNG,已关闭
+delivery_to_lobby,Antar ke Lobby,Delivery to Lobby,ដឹកដល់ឡប់ប៊ី,ส่งถึงล็อบบี้,Giao đến sảnh,配送到大堂
+items,item,items,មុខទំនិញ,รายการ,món,件商品
+view_cart,Lihat Keranjang,View Cart,មើលកន្ត្រក,ดูตะกร้า,Xem giỏ hàng,查看购物车
+your_cart,Keranjangmu,Your Cart,កន្ត្រករបស់អ្នក,ตะกร้าของคุณ,Giỏ hàng,您的购物车
+empty_cart,Keranjang masih kosong.,Your cart is empty.,កន្ត្រកនៅទទេ។,ตะกร้าว่าง,Giỏ hàng đang trống.,购物车是空的。
+building,Gedung,Building,អគារ,อาคาร,Tòa nhà,大楼
+choose_building,Pilih gedung,Choose building,ជ្រើសរើសអគារ,เลือกอาคาร,Chọn tòa nhà,选择大楼
+payment,Pembayaran,Payment,ការទូទាត់,การชำระเงิน,Thanh toán,支付
+cash,Tunai,Cash,សាច់ប្រាក់,เงินสด,Tiền mặt,现金
+qr_pay,QR Pay,QR Pay,QR Pay,QR Pay,QR Pay,二维码支付
+note_optional,Catatan (Opsional),Note (Optional),កំណត់ចំណាំ (ជម្រើស),หมายเหตุ (ไม่บังคับ),Ghi chú (Tùy chọn),备注（可选）
+note_placeholder,Tambahkan catatan...,Add a note...,បន្ថែមកំណត់ចំណាំ...,เพิ่มหมายเหตุ...,Thêm ghi chú...,添加备注...
+subtotal,Subtotal,Subtotal,សរុបរង,ยอดรวมย่อย,Tạm tính,小计
+delivery_fee,Biaya Antar,Delivery Fee,ថ្លៃដឹកជញ្ជូន,ค่าจัดส่ง,Phí giao hàng,配送费
+total,Total,Total,សរុប,รวม,Tổng,总计
+place_order,Pesan Sekarang,Place Order,បញ្ជាទិញ,สั่งซื้อ,Đặt hàng,下单
+store_closed_title,Toko Sedang Tutup,Store Closed,ហាងបិទ,ร้านปิด,Cửa hàng đóng cửa,商店已关闭
+opens_at,Buka kembali pukul,Opens again at,បើកវិញនៅម៉ោង,เปิดอีกครั้งเวลา,Mở lại lúc,再次营业时间
+ordering_unavailable,Pemesanan sedang tidak tersedia.,Ordering is unavailable right now.,ការបញ្ជាទិញមិនអាចប្រើបានឥឡូវនេះ។,ขณะนี้ไม่สามารถสั่งซื้อได้,Hiện chưa thể đặt hàng.,目前无法下单。
+sold_out,Habis,Sold Out,អស់ស្តុក,สินค้าหมด,Hết hàng,售罄
+language,Bahasa,Language,ភាសា,ภาษา,Ngôn ngữ,语言
+select_language,Pilih bahasa,Select language,ជ្រើសរើសភាសា,เลือกภาษา,Chọn ngôn ngữ,选择语言
+order_via,Kirim pesanan melalui,Send order via,ផ្ញើការបញ្ជាទិញតាម,ส่งคำสั่งซื้อผ่าน,Gửi đơn qua,通过以下方式发送订单
+minimum_order,Minimum order,Minimum order,ការបញ្ជាទិញអប្បបរមា,ยอดสั่งซื้อขั้นต่ำ,Đơn tối thiểu,最低订单
+select_building_first,Pilih gedung terlebih dahulu.,Choose a building first.,សូមជ្រើសរើសអគារជាមុន។,กรุณาเลือกอาคารก่อน,Vui lòng chọn tòa nhà trước.,请先选择大楼。
+order_id,ID Pesanan,Order ID,លេខបញ្ជាទិញ,รหัสคำสั่งซื้อ,Mã đơn hàng,订单编号

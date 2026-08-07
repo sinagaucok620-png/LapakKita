@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="220" viewBox="0 0 240 220">
+<rect width="240" height="220" rx="28" fill="#FAF8F3"/>
+<circle cx="30" cy="34" r="52" fill="#D9A62E" opacity=".08"/><circle cx="212" cy="188" r="62" fill="#243B78" opacity=".05"/>
+<rect x="64" y="38" width="112" height="134" rx="24" fill="#F39A3E"/><rect x="82" y="26" width="76" height="15" rx="7" fill="#fff" opacity=".9"/><path d="M140 30 L160 6" stroke="#14244A" stroke-width="8" stroke-linecap="round"/><circle cx="120" cy="106" r="28" fill="#fff" opacity=".28"/>
+<text x="120" y="205" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#14244A">ORANGE</text>
+</svg>
